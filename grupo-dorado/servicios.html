@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicios · Grupo Dorado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="marca" href="index.html" aria-label="Grupo Dorado, inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7dc95"/><stop offset="1" stop-color="#c8922a"/></linearGradient></defs>
+        <circle cx="24" cy="24" r="22.5" fill="none" stroke="url(#g1)" stroke-width="1.5"/>
+        <path d="M9 27c4-1.6 9.5-2.4 15-2.4S35 25.4 39 27c-1.4 1.6-3.4 2.4-6 2.6-2.6-1-5.6-1.5-9-1.5s-6.4.5-9 1.5c-2.6-.2-4.6-1-6-2.6z" fill="url(#g1)"/>
+        <path d="M16.5 25c.6-5.4 3.4-9 7.5-9s6.9 3.6 7.5 9" fill="none" stroke="url(#g1)" stroke-width="2"/>
+        <path d="M14 34h17l5-3.4v8.8L31 36H14z" fill="url(#g1)" opacity=".85"/></svg><span>Grupo Dorado<small>Mariachi · Cartago</small></span></a>
+    <div class="menu"><a href="servicios.html" class="activo" aria-current="page">Servicios</a><a href="como-funciona.html">Cómo funciona</a><a href="repertorio.html">Repertorio</a><a href="preguntas.html">Preguntas</a></div>
+    <div class="der"><a class="btn oro" href="contacto.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.2 1.4z"/></svg><span>Cotizar</span></a>
+    <button class="hamb" id="hamb" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="cajon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+  </div>
+</nav>
+<div class="cajon" id="cajon"><a href="index.html">Inicio</a><a href="servicios.html" class="activo" aria-current="page">Servicios</a><a href="como-funciona.html">Cómo funciona</a><a href="repertorio.html">Repertorio</a><a href="preguntas.html">Preguntas</a><a href="contacto.html">Contacto</a></div>
+<header class="cab">
+  <img src="img/gd_serenata.webp" alt="" onerror="this.remove()">
+  <div class="wrap">
+    <p class="ruta"><a href="index.html">Inicio</a> / Servicios</p>
+    <h1>Tres formas de llenar un momento de <b>música</b></h1>
+    <p class="lead">Elija la ocasión y nosotros adaptamos repertorio, duración y montaje.</p>
+  </div>
+</header>
+<section class="serv" style="padding-top:clamp(50px,7vw,90px)">
+  <div class="wrap">
+    
+
+    <article class="grande rev" id="serenatas">
+      <div class="foto"><img src="img/gd_serenata.webp" alt="Mariachi dando una serenata nocturna frente a una ventana iluminada" loading="lazy" onerror="this.remove()"></div>
+      <div class="txt">
+        <span class="etq">La más pedida</span>
+        <h3>Serenatas sorpresa</h3>
+        <p>Para el cumpleaños de mamá, un aniversario o una reconciliación. Llegamos en silencio, nos colocamos y la primera nota hace el resto.</p>
+        <ul class="lista"><li>Coordinamos la hora con un cómplice de la familia</li><li>Canciones dedicadas con el nombre de la persona</li><li>Ideal para pedidas de mano</li></ul>
+        <a class="btn oro" href="contacto.html" data-servicio="Serenata" style="align-self:start;margin-top:8px">Cotizar serenata</a>
+      </div>
+    </article>
+
+    <div class="dos">
+      <article class="rev" id="bodas">
+        <div class="foto"><img src="img/gd_boda.webp" alt="Mariachi tocando en una boda al aire libre mientras los novios bailan" loading="lazy" onerror="this.remove()"></div>
+        <div class="txt"><h3>Bodas</h3><p>Entrada de los novios, brindis o primer baile: la música en vivo convierte la fiesta en un recuerdo con alma.</p><a class="btn borde" href="contacto.html" data-servicio="Boda" style="align-self:start">Cotizar boda</a></div>
+      </article>
+      <article class="rev" id="celebraciones">
+        <div class="foto"><img src="img/gd_cumple.webp" alt="Mariachi celebrando un cumpleaños familiar en un jardín al atardecer" loading="lazy" onerror="this.remove()"></div>
+        <div class="txt"><h3>Cumpleaños y celebraciones familiares</h3><p>Quince años, graduaciones, Día de la Madre o una reunión familiar. Llevamos la fiesta a su casa, salón o jardín.</p><a class="btn borde" href="contacto.html" data-servicio="Celebración" style="align-self:start">Cotizar celebración</a></div>
+      </article>
+    </div>
+
+    <div class="otros rev"><b>También tocamos en:</b><span><i></i>Misas y despedidas</span><span><i></i>Eventos de empresa</span><span><i></i>Actos escolares</span><span><i></i>Restaurantes</span><span><i></i>Fiestas patronales</span></div>
+  </div>
+</section>
+<section class="final"><div class="wrap rev">
+  <h2>Cuéntenos su idea</h2><p class="lead">Le ayudamos a elegir el servicio y las canciones que mejor encajan con su celebración.</p>
+  <div class="acc"><a class="btn oro" href="contacto.html">Cotizar por WhatsApp</a><a class="btn borde" href="servicios.html">Ver servicios</a></div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="anio"></span> Grupo Dorado · Mariachi de Cartago</span><span>Serenatas · Bodas · Celebraciones</span></div></footer>
+<a class="flota" href="contacto.html" aria-label="Cotizar por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.2 1.4z"/></svg></a>
+<script src="app.js"></script>
+</body>
+</html>
